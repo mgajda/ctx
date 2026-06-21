@@ -22,7 +22,6 @@ Use the single `ctx` entrypoint:
 - `ctx rename <new-name> [--from <existing-workstream>]`
 - `ctx delete <workstream>` or `ctx delete --session-id <id>`
 - `ctx branch <source-workstream> <target-workstream> [--allow-other-repo]`
-- `ctx web --open`
 
 The bundled wrapper is available as `scripts/ctx.sh <subcommand> ...`.
 

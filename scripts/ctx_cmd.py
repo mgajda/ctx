@@ -2615,10 +2615,8 @@ def main():
             if args.claude:
                 ingest_latest_from_claude(ws, sid)
     elif args.cmd == "web":
-        web_args = ["web", "--host", args.host, "--port", str(args.port)]
-        if args.open:
-            web_args.append("--open")
-        return run_ctx_passthrough(web_args)
+        print("ctx web is disabled in this install. Use the CLI.", file=sys.stderr)
+        return 2
     elif args.cmd == "start":
         compress = _should_compress(getattr(args, "compress", False), getattr(args, "no_compress", False))
         capture_note = None
